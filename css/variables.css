@@ -1,0 +1,9 @@
+/* Paleta da Izabella: laranja da logo e do perfil */
+:root {
+  --brand: #c46a1c; --brand-strong: #a35614; --brand-deep: #7a400f; --gold: #fde3c2; --accent: #f29a3a; --wine: #4a2709; --wine-deep: #331b06;
+  --bg-1: #fdfaf6; --bg-2: #fbf1e6; --bg-3: #f4e2cd; --bg-4: #a35614; --bg-5: #874710; --bg-6: #7a400f; --bg-7: #55300b;
+  --text: #2b1f14; --text-muted: #5f4e3f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6dfc6; --line: #f2e6d8;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
